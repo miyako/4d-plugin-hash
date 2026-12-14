@@ -2,7 +2,7 @@ name: Ownership regressions
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   pull_request:
 
 permissions:
